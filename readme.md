@@ -46,3 +46,5 @@ This is a simple, responsive web template for listing students. It is designed t
     git push origin main
     ```
 3.  Ensure GitHub Pages is configured to serve from the `/docs` folder in the repository settings.
+
+21 Supawita Sapsomphong Kookkik
